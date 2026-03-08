@@ -1,0 +1,74 @@
+body {
+  background-color: aqua;
+}
+.hadder {
+  display: flex;
+  font-size: xx-large;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  justify-content: center;
+}
+
+.main {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 150px 150px 150px;
+  grid-template-rows: 150px 150px 150px;
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  border: 2px solid #3498db;
+  color: #3498db;
+  border-radius: 8px;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.img {
+  width: 100%;
+  height: auto;
+  max-width: 120px;
+  object-fit: contain;
+}
+
+.main2 {
+  display: none;
+}
+.final {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 10px;
+  height: 100px;
+}
+
+.final button {
+  background-color: transparent;
+  border: 2px solid #3498db;
+  color: #3498db;
+  border-radius: 8px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.final button:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+.final h3 {
+  margin: 0;
+  font-size: 2rem;
+  margin-top: -10px;
+}
+
+.final2 {
+  display: none;
+}
