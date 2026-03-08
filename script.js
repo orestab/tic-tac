@@ -39,7 +39,8 @@ function isWin() {
         final.classList.remove("final2")
         final.classList.add("final")
         main.classList.add("main2")
-        h3.innerHTML = "переміг"+ " " + a
+        h3.innerHTML = "переміг" + " " + a
+        alert("гра закінчена")
     }
 }
 
